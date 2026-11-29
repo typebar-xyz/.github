@@ -3,8 +3,6 @@
   <img src="typebar-logo-light.svg" alt="Typebar" width="335" height="98">
 </picture>
 
-### Rich text for any surface.
-
 Typebar is a rich text engine for building web and native editing experiences. It handles its own layout, stays fast on million-word documents. The rest is up to you.
 
 - **Built for scale.** A million-word manuscript should feel as responsive as a short note.

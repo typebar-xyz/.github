@@ -1,7 +1,9 @@
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="typebar-logo-dark.svg">
   <img src="typebar-logo-light.svg" alt="Typebar" width="335" height="98">
 </picture>
+</p>
 
 Typebar is a rich text engine for building web and native editing experiences. It handles its own layout, stays fast on million-word documents. The rest is up to you.
 
